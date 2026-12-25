@@ -4,28 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Index — AGADIR·ATLAS</title>
-  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="tp_css/ex8/style8.css">
 </head>
 <body>
-  <header>
-    <h1>AGADIR·ATLAS</h1>
-    <nav>
-      <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="index.html">Index</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <section>
-      <h2>Index</h2>
-      <p>Complétez le contenu de cette nouvelle page.</p>
-    </section>
-  </main>
-
-  <footer>
-    <p>© 2026 AGADIR·ATLAS — Tous droits réservés</p>
-  </footer>
+    <p id="p1">Bonjour, comment ça va ?</p>
+    <p id="p2">مرحبا كيف الحال</p>
+    <p id="p3">Bonjour, comment ça va ?</p>
+    <p id="p4">Bonjour, comment ça va ?</p>
 </body>
 </html>
+
+<!--
+1-
+Dans #p3, direction: rtl; aligne le texte à droite et déplace la ponctuation (?) à gauche, mais les lettres restent dans le bon ordre. Dans #p4, l'ajout de unicode-bidi: bidi-override; force l'inversion de chaque caractère de droite à gauche (? av aç tnemmoc ,ruojnoB).
+2-
+Parce que l'arabe est naturellement écrit de droite à gauche (RTL) : sans bidi-override, les caractères s'affichent déjà dans leur sens normal de lecture.
+-->
