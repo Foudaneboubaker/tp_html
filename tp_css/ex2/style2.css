@@ -1,6 +1,21 @@
-/* Feuille de style additionnelle : tp_css/ex2/style.css */
-/* Exemple :
-section {
-  border-radius: 12px;
+div {
+    width: 320px;
+    padding: 12px;
+    margin: 8px;
+    color: white;
 }
-*/
+
+.nom {
+  background-color: grey; 
+}
+.hexa {
+  background-color: #808080;
+}
+
+.rgb { 
+  background-color: rgb(128, 128, 128);
+}
+.rgba {
+    background-color: rgba(128, 128, 128, 0.3);
+    color: black;
+}
