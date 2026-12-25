@@ -17,8 +17,12 @@ color: green;
     <p style="color: red; font-size: 20px;">Style dans la balise</p>
   
   <!--
+  1-
   La méthode externe (fichier style.css lié avec <link>), 
   car il suffit de lier le même fichier à toutes les pages HTML.
+  2-
+  Non, le <h2> reste vert. Parce que la balise <style> est placée après <link rel="stylesheet" href="style.css"> dans le <head>, 
+  et à priorité égale (même sélecteur h2), c'est la dernière règle déclarée qui l'emporte.
   -->
 </body>
 </html>
