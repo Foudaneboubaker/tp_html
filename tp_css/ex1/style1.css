@@ -1,6 +1,5 @@
-/* Feuille de style additionnelle : tp_css/ex1/style.css */
-/* Exemple :
-section {
-  border-radius: 12px;
+/* Titre de niveau 1 */
+h1 {
+    color: blue;
+    background-color: lightblue;
 }
-*/
